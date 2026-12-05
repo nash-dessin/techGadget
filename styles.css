@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+}
+
+.container {
+    max-width: 60rem;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 2em;
+}
+
+.grid {
+    display: flex;
+    gap: 2%;
+}
+
+.grid article {
+    width: 49%;
+    margin: 1em 0;
+    padding: 1.5em;
+    border: 0.15em solid #ddd;
+    border-radius: 0.5em;
+    background: white;
+}
+
+.grid article:first-of-type {
+    border-color: gold;
+}
+
+.price-tag {
+    margin: 1em 0;
+    font-weight: bold;
+}
+
+.price-tag > span {
+    color: #b8860b;
+    font-size: 1.25em;
+}
+
+h2 + p {
+    color: #b22222;
+    font-weight: bold;
+}
+
+button {
+    padding: 0.75em 1.25em;
+    border: 0;
+    border-radius: 0.25em;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1746a2;
+}
+
+.features {
+    margin: 2em 0;
+    padding: 0;
+    list-style-position: inside;
+}
+
+.features li {
+    padding: 0.75em 1em;
+}
+
+.features li:nth-child(even) {
+    background: #e5e7eb;
+}
+
+footer {
+    margin-top: 2em;
+    padding: 1em;
+    background: #1f2937;
+}
+
+footer a {
+    margin-right: 1em;
+    color: white;
+}
+
+@media (max-width: 40rem) {
+    .grid {
+        display: block;
+    }
+
+    .grid article {
+        width: 100%;
+    }
+}
